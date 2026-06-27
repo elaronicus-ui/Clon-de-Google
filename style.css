@@ -1,0 +1,143 @@
+/* Selector de etiqueta - Reseteo básico y tipografía */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #202124;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+/* --- ESTILOS DEL HEADER --- */
+.main-header {
+    height: 60px;
+    display: flex;
+    justify-content: flex-end; /* Alinea los elementos a la derecha */
+    align-items: center;
+    padding: 0 20px;
+}
+
+.header-nav {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Espacio entre los enlaces e iconos */
+}
+
+/* Selector descendente */
+.header-nav a {
+    text-decoration: none;
+    color: rgba(0,0,0,0.87);
+}
+
+.header-nav a:hover {
+    text-decoration: underline;
+}
+
+.profile-pic {
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* --- ESTILOS DEL MAIN --- */
+.main-content {
+    flex: 1; /* Hace que el main ocupe el espacio central disponible */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: -60px; /* Compensa el tamaño del header para centrar mejor */
+}
+
+/* Simulación del logo con colores de Google */
+.logo-text {
+    font-size: 90px;
+    font-family: 'Product Sans', Arial, sans-serif;
+    margin-bottom: 30px;
+    letter-spacing: -2px;
+}
+
+.blue { color: #4285F4; }
+.red { color: #EA4335; }
+.yellow { color: #FBBC05; }
+.green { color: #34A853; }
+
+.search-box {
+    border: 1px solid #e0e0e0;
+    border-radius: 24px;
+    padding: 10px 20px;
+    width: 580px;
+    max-width: 90%;
+    display: flex;
+    margin-bottom: 25px;
+}
+
+.search-box:hover {
+    box-shadow: 0 1px 6px rgba(32,33,36,0.28);
+    border-color: rgba(223,225,229,0);
+}
+
+.search-input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+.search-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.btn {
+    background-color: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    border-radius: 4px;
+    color: #3c4043;
+    padding: 10px 16px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    border: 1px solid #dadce0;
+    color: #202124;
+}
+
+/* --- ESTILOS DEL FOOTER --- */
+.main-footer {
+    background-color: #f2f2f2;
+}
+
+.main-footer hr {
+    border: 0;
+    border-top: 1px solid #dadce0;
+    margin: 0;
+}
+
+.footer-top {
+    padding: 15px 30px;
+    color: rgba(0,0,0,0.54);
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between; /* Izquierda y derecha separados */
+    padding: 15px 30px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-left, .footer-right {
+    display: flex;
+    gap: 30px;
+}
+
+.footer-bottom a {
+    text-decoration: none;
+    color: #70757a;
+}
+
+.footer-bottom a:hover {
+    color: #3c4043;
+}
